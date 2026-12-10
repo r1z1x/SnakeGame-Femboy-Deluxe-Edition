@@ -1,0 +1,9 @@
+D:\Ларионов\3 Denb\Новая папка\SnakeGame\bin\Debug\SnakeGame.exe.config
+D:\Ларионов\3 Denb\Новая папка\SnakeGame\bin\Debug\SnakeGame.exe
+D:\Ларионов\3 Denb\Новая папка\SnakeGame\bin\Debug\SnakeGame.pdb
+D:\Ларионов\3 Denb\Новая папка\SnakeGame\obj\Debug\SnakeGame.csproj.AssemblyReference.cache
+D:\Ларионов\3 Denb\Новая папка\SnakeGame\obj\Debug\SnakeGame.Properties.Resources.resources
+D:\Ларионов\3 Denb\Новая папка\SnakeGame\obj\Debug\SnakeGame.csproj.GenerateResource.cache
+D:\Ларионов\3 Denb\Новая папка\SnakeGame\obj\Debug\SnakeGame.csproj.CoreCompileInputs.cache
+D:\Ларионов\3 Denb\Новая папка\SnakeGame\obj\Debug\SnakeGame.exe
+D:\Ларионов\3 Denb\Новая папка\SnakeGame\obj\Debug\SnakeGame.pdb
